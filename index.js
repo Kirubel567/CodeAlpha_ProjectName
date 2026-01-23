@@ -1,6 +1,6 @@
 document.querySelector("button").addEventListener("click", function(){ 
     birthDate = document.querySelector("input").value; 
-    
+      
     let firstDate = new Date(birthDate); 
     let today = new Date(); 
     let age = today.getFullYear() - firstDate.getFullYear(); 
