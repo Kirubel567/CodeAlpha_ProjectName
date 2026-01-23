@@ -1,4 +1,4 @@
-document.querySelector("button").addEventListener("click", function(){
+document.querySelector("button").addEventListener("click", function(){ 
     birthDate = document.querySelector("input").value; 
     
     let firstDate = new Date(birthDate); 
