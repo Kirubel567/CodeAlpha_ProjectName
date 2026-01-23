@@ -5,7 +5,7 @@ document.querySelector("button").addEventListener("click", function(){
     let today = new Date(); 
     let age = today.getFullYear() - firstDate.getFullYear(); 
     let monthDiff = today.getMonth() - firstDate.getMonth(); 
-    let dateDiff = today.getDate() - firstDate.getDate(); 
+    let dateDiff = today.getDate() - firstDate.getDate();  
 
     //look for any invalid subtractions in monthDifff and dateDiff
     if(dateDiff < 0){
